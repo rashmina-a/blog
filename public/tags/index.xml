@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Tue, 17 Nov 2026 00:00:00 +0000</lastBuildDate>
+			<lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
 		
 			<atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Again</title>
+				<link>/tags/again/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>/tags/again/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>New</title>
+				<link>/tags/new/</link>
+				<pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
+				<guid>/tags/new/</guid>
+				<description></description>
+			</item>
 			<item>
 				<title>Fun</title>
 				<link>/tags/fun/</link>
@@ -32,13 +46,6 @@
 				<link>/tags/stuff/</link>
 				<pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
 				<guid>/tags/stuff/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Again</title>
-				<link>/tags/again/</link>
-				<pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>/tags/again/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -81,13 +88,6 @@
 				<link>/tags/hobby/</link>
 				<pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
 				<guid>/tags/hobby/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>New</title>
-				<link>/tags/new/</link>
-				<pubDate>Wed, 14 Oct 2026 00:00:00 +0000</pubDate>
-				<guid>/tags/new/</guid>
 				<description></description>
 			</item>
 			<item>

@@ -4,7 +4,7 @@ import shutil
 
 # Paths (using raw strings to handle Windows backslashes correctly)
 posts_dir = r"C:\Users\Lenovo\Documents\blog_hugo\content\posts\posts"
-attachments_dir = r"C:\Users\Lenovo\Documents\Life"
+attachments_dir = r"C:\Users\Lenovo\Documents\Life\Attachments"
 static_images_dir = r"C:\Users\Lenovo\Documents\blog_hugo\static\images"
 
 # Step 1: Process each markdown file in the posts directory
